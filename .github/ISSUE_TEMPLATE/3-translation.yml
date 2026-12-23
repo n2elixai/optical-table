@@ -1,0 +1,13 @@
+name: Translation
+description: A word or sentence that a native speaker would write differently.
+labels: [translation]
+body:
+  - type: input
+    id: language
+    attributes: {label: Language}
+    validations: {required: true}
+  - type: textarea
+    id: text
+    attributes:
+      label: Text now, and your suggestion
+    validations: {required: true}

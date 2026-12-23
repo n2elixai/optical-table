@@ -1,0 +1,28 @@
+name: Something is wrong
+description: An error message, a wrong number or a wrong picture.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: For a wrong number, please say where the expected value comes from.
+    validations: {required: true}
+  - type: textarea
+    id: how
+    attributes:
+      label: How can we see it too?
+      description: The example or the components and values you used. You can attach the .blend file as a .zip. It may contain folder names from your computer.
+    validations: {required: true}
+  - type: input
+    id: versions
+    attributes:
+      label: Operating system, Blender version, add-on version
+      placeholder: "Windows 11, Blender 5.3.1, 0.12.0"
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes:
+      label: Error text
+      description: "Windows: Window > Toggle System Console. Linux and macOS: start Blender from a terminal."
+      render: text

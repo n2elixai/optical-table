@@ -1,0 +1,37 @@
+name: Trial report
+description: You tried the add-on. Tell us what worked and what did not.
+title: "Trial: "
+labels: [trial]
+body:
+  - type: dropdown
+    id: system
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, Linux, macOS]
+    validations: {required: true}
+  - type: input
+    id: blender
+    attributes:
+      label: Blender version
+      placeholder: "5.3.1"
+    validations: {required: true}
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card
+  - type: textarea
+    id: steps
+    attributes:
+      label: Which steps of the trial worked, which did not?
+      description: The numbers from docs/TRIAL.md are enough. A screenshot helps.
+      placeholder: "1-12 worked. / Step 5: the rings are missing."
+    validations: {required: true}
+  - type: textarea
+    id: real
+    attributes:
+      label: Comparison with a real setup
+      description: Optional. Components, measured value, calculated value.
+  - type: textarea
+    id: wish
+    attributes:
+      label: What was missing or confusing?
