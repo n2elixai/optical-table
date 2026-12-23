@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "optical_table"
+version = "0.12.0"
+name = "Optical Table"
+tagline = "Virtual optical table with live 3D light beams, 12 languages"
+maintainer = "Optical Table"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Physics", "3D View"]
+
+[permissions]
+files = "Import lens/glass files, keep part library, save CSV/PNG/HTML"
