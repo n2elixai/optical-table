@@ -19,7 +19,7 @@
 
 ## التثبيت
 
-1. نزّل الملف `optical_table-0.12.0.zip` من [صفحة الإصدارات](https://github.com/n2elixai/optical-table/releases). لا تفك ضغطه.
+1. نزّل الملف `optical_table-0.12.1.zip` من [صفحة الإصدارات](https://github.com/n2elixai/optical-table/releases). لا تفك ضغطه.
 2. في Blender: ‏Edit > Preferences > Get Extensions > السهم في أعلى اليمين > **Install from Disk** ثم اختر الملف.
 3. اضغط **N** في العرض ثلاثي الأبعاد وافتح التبويب **Optics**. اختر اللغة من القائمة ذات أيقونة الكرة الأرضية في الأعلى.
 

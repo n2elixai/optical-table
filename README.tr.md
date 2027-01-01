@@ -16,7 +16,7 @@
 **Denendiği yerler:** macOS'ta Blender 4.2 LTS ve 5.3; aynı sürümler Windows ve Linux'ta yalnızca otomatik testlerle denendi, pencereye bir kişi bakmadı. Sonuçlar ders kitabı formülleri ve [24 literatür sistemiyle](literature/COMPARISON.md) karşılaştırıldı; ölçülmüş bir düzenekle karşılaştırma henüz yok. Sınırlar için [Hesaba katılmayanlar](#hesaba-katılmayanlar) bölümüne bakın.
 
 ## Kurulum
-1. [Sürümler sayfasından](https://github.com/n2elixai/optical-table/releases) `optical_table-0.12.0.zip` dosyasını indirin, açmayın.
+1. [Sürümler sayfasından](https://github.com/n2elixai/optical-table/releases) `optical_table-0.12.1.zip` dosyasını indirin, açmayın.
 2. Blender: Edit > Preferences > Get Extensions > sağ üstteki ok > **Install from Disk**, dosyayı seçin.
 3. 3B görünümde **N** tuşu > **Optics** sekmesi.
 
@@ -139,7 +139,7 @@ Işık, yüklediğiniz veriye göre yol alır; parçayı kimin ürettiği öneml
 
 **C. Ölçüm eğrileri**: bir bileşeni seçip **Kaplama verisi yükle** (yansıtma veya geçirgenlik), kaynakta **Tayf yükle** deyin. Dalga boyu ve değer sütunları olan CSV, TXT ve XLSX dosyaları okunur. Her dalga boyunda ne kadar ışığın yansıyacağını veya geçeceğini artık bu eğri belirler; açı ve polarizasyon hesaba katılmaz.
 
-Gerçek dosyalarla denendi: Thorlabs'ten 16, Edmund Optics'ten 6 (.zmx ve .seq), Newport'tan 3 (ikisi .zip içinde) dosya ve bir Newport kaplama tablosu. Hepsinde hesaplanan odak üreticinin değeriyle 0,004 mm içinde aynı. Başka üreticilerin dosyaları henüz denenmedi.
+Gerçek dosyalarla denendi: Thorlabs'ten 16, Edmund Optics'ten 6 (.zmx ve .seq), Newport'tan 3 (ikisi .zip içinde), OptoSigma'dan 2 dosya ve bir Newport kaplama tablosu. Hepsinde hesaplanan odak üreticinin değeriyle 0,004 mm içinde aynı. Başka üreticilerin dosyaları henüz denenmedi.
 
 Asferik (konik + çift dereceli terimler), silindirik ve asilindirik mercekler de okunur. Lazer diyot penceresi gibi düz camlar alınmaz, pencerede bildirilir.
 Kalıplanmış cam (D-ZK3M, D-LAK6_MOLD) ve B270 verisi yaklaşıktır; ayrıntı `glasses.py` içindedir.

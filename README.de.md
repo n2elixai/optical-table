@@ -17,7 +17,7 @@ Ein kostenloses Blender-Add-on: Bauen Sie Ihren optischen Aufbau auf einem virtu
 
 ## Installation
 
-1. Laden Sie `optical_table-0.12.0.zip` von der [Release-Seite](https://github.com/n2elixai/optical-table/releases) herunter. Nicht entpacken.
+1. Laden Sie `optical_table-0.12.1.zip` von der [Release-Seite](https://github.com/n2elixai/optical-table/releases) herunter. Nicht entpacken.
 2. In Blender: Edit > Preferences > Get Extensions > Pfeil oben rechts > **Install from Disk** und die Datei auswählen.
 3. Drücken Sie **N** in der 3D-Ansicht und öffnen Sie den Reiter **Optics**. Die Sprache wählen Sie oben in der Liste mit dem Globus.
 

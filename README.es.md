@@ -17,7 +17,7 @@ Complemento gratuito para Blender: monte su sistema óptico en una mesa virtual 
 
 ## Instalación
 
-1. Descargue `optical_table-0.12.0.zip` de la [página de versiones](https://github.com/n2elixai/optical-table/releases). No lo descomprima.
+1. Descargue `optical_table-0.12.1.zip` de la [página de versiones](https://github.com/n2elixai/optical-table/releases). No lo descomprima.
 2. En Blender: Edit > Preferences > Get Extensions > flecha arriba a la derecha > **Install from Disk** y elija el archivo.
 3. Pulse **N** en la vista 3D y abra la pestaña **Optics**. Elija el idioma en la lista con el icono del globo, arriba.
 

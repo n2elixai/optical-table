@@ -17,7 +17,7 @@
 
 ## 安装
 
-1. 从[发布页面](https://github.com/n2elixai/optical-table/releases)下载 `optical_table-0.12.0.zip`，不要解压。
+1. 从[发布页面](https://github.com/n2elixai/optical-table/releases)下载 `optical_table-0.12.1.zip`，不要解压。
 2. 在 Blender 中：Edit > Preferences > Get Extensions > 右上角箭头 > **Install from Disk**，选择该文件。
 3. 在三维视图中按 **N**，打开 **Optics** 选项卡。用顶部带地球图标的列表选择语言。
 

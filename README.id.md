@@ -17,7 +17,7 @@ Add-on Blender gratis: rakit susunan optik di meja virtual dan lihat ke mana cah
 
 ## Pemasangan
 
-1. Unduh `optical_table-0.12.0.zip` dari [halaman rilis](https://github.com/n2elixai/optical-table/releases). Jangan diekstrak.
+1. Unduh `optical_table-0.12.1.zip` dari [halaman rilis](https://github.com/n2elixai/optical-table/releases). Jangan diekstrak.
 2. Di Blender: Edit > Preferences > Get Extensions > panah di kanan atas > **Install from Disk**, lalu pilih berkasnya.
 3. Tekan **N** di tampilan 3D dan buka tab **Optics**. Pilih bahasa dari daftar berikon bola dunia di bagian atas.
 

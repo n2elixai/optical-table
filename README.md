@@ -16,7 +16,7 @@ A free Blender add-on: build an optical setup on a virtual breadboard and see wh
 **Tested with:** Blender 4.2 LTS and 5.3 on macOS; the same versions on Windows and Linux by automatic tests only, without a person looking at the window. Results are checked against textbook formulas and [24 systems from the literature](literature/COMPARISON.md); a comparison with a measured setup is still missing. See [Not included](#not-included) for the limits.
 
 ## Install
-1. Download `optical_table-0.12.0.zip` from the [releases page](https://github.com/n2elixai/optical-table/releases). Do not unpack it.
+1. Download `optical_table-0.12.1.zip` from the [releases page](https://github.com/n2elixai/optical-table/releases). Do not unpack it.
 2. Blender: Edit > Preferences > Get Extensions > arrow at the top right > **Install from Disk** and choose the file.
 3. Press **N** in the 3D view and open the **Optics** tab.
 
@@ -139,7 +139,7 @@ The light follows the data you load; it does not matter who made the part. There
 
 **C. Measured curves**: select a component and choose **Load coating data** (reflectance or transmission) or, for a source, **Load spectrum**. CSV, TXT and XLSX files with wavelength and value columns are read. The curve then decides how much light is reflected or passes at each wavelength; angle and polarization are not included.
 
-Checked with real files: 16 from Thorlabs, 6 from Edmund Optics (.zmx and .seq) and 3 from Newport (two in .zip), plus one Newport coating table. In every file the calculated focus agrees with the manufacturer's value within 0.004 mm. Files from other manufacturers have not been tried yet.
+Checked with real files: 16 from Thorlabs, 6 from Edmund Optics (.zmx and .seq), 3 from Newport (two in .zip) and 2 from OptoSigma, plus one Newport coating table. In every file the calculated focus agrees with the manufacturer's value within 0.004 mm. Files from other manufacturers have not been tried yet.
 
 Aspheric (conic + even-order terms), cylindrical and acylindrical lenses are read too. Flat glass such as a laser diode window is skipped, and the dialog says so.
 Data for molded glass (D-ZK3M, D-LAK6_MOLD) and B270 is approximate; see `glasses.py`.

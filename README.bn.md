@@ -17,7 +17,7 @@
 
 ## ইনস্টল করা
 
-1. [রিলিজ পাতা](https://github.com/n2elixai/optical-table/releases) থেকে `optical_table-0.12.0.zip` ডাউনলোড করুন। ফাইলটি আনজিপ করবেন না।
+1. [রিলিজ পাতা](https://github.com/n2elixai/optical-table/releases) থেকে `optical_table-0.12.1.zip` ডাউনলোড করুন। ফাইলটি আনজিপ করবেন না।
 2. Blender-এ: Edit > Preferences > Get Extensions > উপরে ডানদিকের তীর > **Install from Disk**, তারপর ফাইলটি বেছে নিন।
 3. 3D ভিউতে **N** চাপুন এবং **Optics** ট্যাব খুলুন। উপরে গ্লোব আইকনের তালিকা থেকে ভাষা বেছে নিন।
 
