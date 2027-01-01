@@ -106,6 +106,9 @@ def _bare(name):
 
 
 _by_bare = {_bare(k): k for k in reversed(list(GLASSES))}
+# Other names of the same material in lens files: Zemax MISC catalog, common abbreviation
+for _name in ("SILICA", "F_SILICA"):
+    _by_bare.setdefault(_bare(_name), "FUSED_SILICA")
 
 
 def find(name):
