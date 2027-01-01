@@ -55,6 +55,10 @@ class Catalog(unittest.TestCase):
             self.assertAlmostEqual(o.index(g, 587.5618), nd, delta=1.1e-5, msg=g)
             self.assertAlmostEqual(glasses.abbe(g), vd, delta=0.012, msg=g)
 
+    def test_other_names_of_fused_silica(self):
+        for name in ("SILICA", "silica", "F_SILICA"):
+            self.assertEqual(glasses.find(name), "FUSED_SILICA")
+
     def test_ndvd_model(self):
         m = ["NDVD", 1.5168, 64.17]
         self.assertAlmostEqual(glasses.abbe(m), 64.17, places=6)
